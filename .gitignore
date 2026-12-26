@@ -1,0 +1,11 @@
+# OS / editor cruft
+__pycache__/
+*.pyc
+.DS_Store
+
+# Build output
+dist/
+
+# Python
+build.py.orig
+__pycache__/
